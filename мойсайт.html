@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Мой блог</title>
+  <style>
+    /* Общие стили */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    header {
+      background: #045fe77d;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 6px rgba(210, 129, 129, 0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+
+    section {
+      background: rgba(171, 208, 8, 0.416);
+      margin-bottom: 30px;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #036343;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .post {
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 1px dashed #ddd;
+    }
+
+    .post:last-child {
+      border-bottom: none;
+    }
+
+    .post h3 {
+      margin: 0 0 5px;
+      color: #333;
+    }
+
+    .post .date {
+      font-size: 0.9em;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+      color: #777;
+      font-size: 0.9em;
+    }
+
+    /* Адаптивность */
+    @media (max-width: 768px) {
+      .container {
+        width: 95%;
+        padding: 10px;
+      }
+      header h1 {
+        font-size: 1.8em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Заголовок -->
+     <div style="text-align: center;">
+  <img src="https://avatars.mds.yandex.net/i?id=15453c727734f6cbdb38466eb317dfcd_l-5192502-images-thumbs&n=13" alt="Фото" style="border-radius: 70%; width: 250px; box-shadow: 2px 2px 5px rgba(0,0,0,0.2); margin: 20px 0;">
+</div>
+    <header>
+      <h1>Наша мини фирма SG!</h1>
+      <p>мы старемся стать лучше в работе и саморазвитии</p>
+    </header>
+
+    <!-- О0о нас -->
+    <section>
+      <h2>Здесь мы будем тестировать наши идеи</h2>
+      <p>. Сюда чето напишем</p>
+      <p>. цвета подобраны блевотно прекрасно </p>
+    </section>
+
+    <!-- Услуги -->
+    <section>
+      <h2>Услуги</h2>
+      <ul>
+        <li><strong>Верстка сайтов</strong> --- </li>
+        <li><strong>Написание текстов</strong> -- </li>
+        <li><strong>Дизайн</strong> с первым шагом </li>
+      </ul>
+    </section>
+
+    <!-- Твои идеи -->
+    <section>
+      <h2>Последние записи</h2>
+
+      <div class="post">
+        <h3>Как начать вести блог</h3>
+        <div class="date">01 апреля 2025</div>
+        <p>Главное — не ждать идеального момента. Просто начни писать. Не важно, кто это прочитает. Важно, что ты выразил мысль.</p>
+      </div>
+
+      <div class="post">
+        <h3>Мои любимые инструменты в 2025</h3>
+        <div class="date">1 апреля 2025</div>
+        <p>Виски и егерь / кофе и секс </p>
+      </div>
+
+    </section>
+
+    <!-- Футер -->
+    <footer>
+      &copy; 2025. Создано с любовью.
+    </footer>
+
+  </div>
+
+</body>
+</html>
